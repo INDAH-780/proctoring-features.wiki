@@ -128,3 +128,46 @@
 > - **Online Exams:** Ensure that students do not cheat by switching tabs or using unauthorized tools during an exam.
 > - **Certifications:** Monitor participants to ensure the integrity of online certification processes.
 > - **Secure Surveys:** Use the library in secure online survey applications that require user focus and activity tracking.
+
+
+***
+
+## Changelog
+ ### a. Version 1.0.0
+       - Initial release.
+       - Features:
+         * Fullscreen enforcement.
+         * Keystroke logging.
+         * Window switching detection.
+         * Suspicious activity detection.
+         * Session summary and reporting.
+         * Periodic screenshot capture (screen only).
+### b. Version 1.1.0
+       - Features added
+         * Added customizability for timer notification intervals.
+         * Added an option to adjust the suspicious activity detection threshold.
+         * Improved fullscreen enforcement, ensuring it works across more browsers.
+         * Added the ability to capture both screen and webcam simultaneously in screenshots.
+
+
+***
+
+## Contributing
+> We welcome contributions to the Proctoring Library. If you would like to contribute, please follow these steps:
+
+> - Fork the repository.
+> - Clone your fork to your local machine.
+> - Create a new branch for your feature or bugfix.
+> - Make your changes and test them.
+> - Submit a pull request with a detailed description of your changes.
+
+***
+
+## License
+> The Proctoring Library is licensed under the MIT License.
+
+***
+
+## Contact
+> For support or to report issues, please contact us via [mbahindah780@gmail.com].
+
