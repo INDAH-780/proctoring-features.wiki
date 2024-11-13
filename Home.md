@@ -107,7 +107,7 @@
 
 > Refer to [[Features Overview|internal-ref]] for usage
 
-### Customization Options
+## Customization Options
 > - **Fullscreen Mode:** 
 > You can customize the fullscreen behavior by deciding whether the fullscreen mode should be enforced immediately or based on user interaction.
 
